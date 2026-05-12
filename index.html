@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>George | Web Developer</title>
 
+  <title>George | Fullstack Web Developer</title>
+
+  <!-- GOOGLE FONTS -->
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
 
   <style>
@@ -14,11 +16,11 @@
       --bg2:#171717;
       --card:#1d1d1d;
       --gold:#c9a84c;
-      --gold-light:#f3d98d;
+      --gold-light:#f5dd97;
       --text:#f4f0e8;
       --muted:#9c9891;
       --green:#25d366;
-      --radius:18px;
+      --radius:20px;
     }
 
     *{
@@ -42,6 +44,10 @@
       text-decoration:none;
     }
 
+    img{
+      max-width:100%;
+    }
+
     /* NAVBAR */
 
     nav{
@@ -49,18 +55,18 @@
       top:0;
       left:0;
       width:100%;
-      z-index:999;
+      z-index:1000;
       display:flex;
       justify-content:space-between;
       align-items:center;
-      padding:1rem 3rem;
-      background:rgba(15,15,15,.8);
+      padding:1rem 5%;
+      background:rgba(15,15,15,.92);
       backdrop-filter:blur(15px);
-      border-bottom:1px solid rgba(201,168,76,.15);
+      border-bottom:1px solid rgba(201,168,76,.1);
     }
 
     .logo{
-      font-size:1.8rem;
+      font-size:2rem;
       color:var(--gold);
       font-family:'Cormorant Garamond',serif;
       font-weight:700;
@@ -70,13 +76,14 @@
       display:flex;
       gap:2rem;
       align-items:center;
+      flex-wrap:wrap;
     }
 
     .nav-links a{
       color:var(--muted);
       font-size:.85rem;
-      text-transform:uppercase;
       letter-spacing:.1em;
+      text-transform:uppercase;
       transition:.3s;
     }
 
@@ -85,7 +92,7 @@
     }
 
     .hire-btn{
-      padding:.8rem 1.5rem;
+      padding:.8rem 1.4rem;
       border:1px solid var(--gold);
       border-radius:100px;
       color:var(--gold)!important;
@@ -102,40 +109,40 @@
       min-height:100vh;
       display:flex;
       align-items:center;
-      padding:0 3rem;
-      position:relative;
+      padding:7rem 5% 4rem;
     }
 
     .hero-content{
-      max-width:700px;
+      max-width:760px;
     }
 
     .badge{
       display:inline-flex;
       align-items:center;
       gap:.5rem;
-      padding:.5rem 1rem;
-      border:1px solid rgba(201,168,76,.25);
+      padding:.55rem 1rem;
       border-radius:100px;
+      border:1px solid rgba(201,168,76,.2);
       color:var(--gold);
       margin-bottom:2rem;
       font-size:.75rem;
       text-transform:uppercase;
       letter-spacing:.1em;
+      flex-wrap:wrap;
     }
 
     .dot{
       width:8px;
       height:8px;
-      background:var(--green);
       border-radius:50%;
+      background:var(--green);
     }
 
     .hero h1{
       font-size:clamp(3rem,10vw,7rem);
       line-height:1;
-      font-family:'Cormorant Garamond',serif;
       margin-bottom:1rem;
+      font-family:'Cormorant Garamond',serif;
     }
 
     .hero h1 span{
@@ -145,9 +152,9 @@
 
     .hero p{
       color:var(--muted);
-      line-height:1.8;
+      line-height:1.9;
       font-size:1.05rem;
-      max-width:550px;
+      max-width:650px;
     }
 
     .hero-buttons{
@@ -160,9 +167,10 @@
     .btn{
       padding:1rem 2rem;
       border-radius:100px;
+      display:inline-block;
       font-weight:700;
       transition:.3s;
-      display:inline-block;
+      text-align:center;
     }
 
     .btn-primary{
@@ -181,18 +189,18 @@
     }
 
     .btn-outline:hover{
-      border-color:var(--gold);
       background:rgba(201,168,76,.08);
+      border-color:var(--gold);
     }
 
-    /* SECTION */
+    /* GENERAL */
 
     section{
-      padding:6rem 2rem;
+      padding:6rem 5%;
     }
 
     .container{
-      max-width:1100px;
+      max-width:1200px;
       margin:auto;
     }
 
@@ -228,6 +236,7 @@
       display:grid;
       grid-template-columns:1fr 1fr;
       gap:3rem;
+      align-items:start;
     }
 
     .about-text p{
@@ -246,16 +255,16 @@
     .skill{
       padding:.5rem 1rem;
       border-radius:100px;
-      border:1px solid rgba(201,168,76,.25);
+      border:1px solid rgba(201,168,76,.2);
       color:var(--gold);
       font-size:.8rem;
     }
 
     .stats{
       background:var(--bg2);
-      border:1px solid rgba(201,168,76,.1);
       border-radius:var(--radius);
       padding:2rem;
+      border:1px solid rgba(201,168,76,.1);
     }
 
     .stat{
@@ -276,30 +285,48 @@
       color:var(--muted);
     }
 
-    /* PROJECTS */
+    /* SERVICES */
 
-    #projects{
+    #services{
       background:var(--bg2);
     }
 
+    .services-grid,
     .projects-grid{
       display:grid;
       grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
       gap:1.5rem;
     }
 
+    .service-card,
     .project-card{
       background:var(--card);
-      border-radius:var(--radius);
       padding:2rem;
+      border-radius:var(--radius);
       border:1px solid rgba(201,168,76,.08);
       transition:.3s;
     }
 
+    .service-card:hover,
     .project-card:hover{
       transform:translateY(-8px);
       border-color:rgba(201,168,76,.3);
     }
+
+    .service-card h3,
+    .project-card h3{
+      font-size:1.5rem;
+      margin-bottom:1rem;
+      font-family:'Cormorant Garamond',serif;
+    }
+
+    .service-card p,
+    .project-card p{
+      color:var(--muted);
+      line-height:1.8;
+    }
+
+    /* PROJECTS */
 
     .project-tag{
       display:inline-block;
@@ -310,30 +337,17 @@
       font-size:.7rem;
       margin-bottom:1rem;
       text-transform:uppercase;
-      letter-spacing:.08em;
-    }
-
-    .project-card h3{
-      margin-bottom:.8rem;
-      font-size:1.5rem;
-      font-family:'Cormorant Garamond',serif;
-    }
-
-    .project-card p{
-      color:var(--muted);
-      line-height:1.7;
-      margin-bottom:1.5rem;
     }
 
     .tech-stack{
       display:flex;
       flex-wrap:wrap;
       gap:.5rem;
-      margin-bottom:1.5rem;
+      margin:1.5rem 0;
     }
 
     .tech{
-      padding:.3rem .8rem;
+      padding:.35rem .8rem;
       border-radius:100px;
       border:1px solid rgba(255,255,255,.08);
       font-size:.75rem;
@@ -350,10 +364,11 @@
       padding:.8rem 1.2rem;
       border-radius:100px;
       background:rgba(201,168,76,.08);
-      color:var(--gold);
       border:1px solid rgba(201,168,76,.2);
-      font-size:.8rem;
+      color:var(--gold);
+      font-size:.85rem;
       transition:.3s;
+      text-align:center;
     }
 
     .project-btn:hover{
@@ -371,7 +386,7 @@
 
     .contact-info p{
       color:var(--muted);
-      line-height:1.8;
+      line-height:1.9;
       margin-bottom:2rem;
     }
 
@@ -385,6 +400,8 @@
       border:1px solid rgba(201,168,76,.1);
       margin-bottom:1rem;
       color:var(--text);
+      transition:.3s;
+      word-break:break-word;
     }
 
     .contact-card:hover{
@@ -418,8 +435,8 @@
       background:var(--green);
       color:#fff;
       border-radius:100px;
-      margin-bottom:1rem;
       font-weight:700;
+      margin-bottom:1rem;
     }
 
     .email-btn{
@@ -427,9 +444,9 @@
       width:100%;
       text-align:center;
       padding:1rem;
+      border-radius:100px;
       border:1px solid rgba(201,168,76,.3);
       color:var(--gold);
-      border-radius:100px;
       font-weight:700;
     }
 
@@ -440,39 +457,94 @@
       text-align:center;
       border-top:1px solid rgba(201,168,76,.1);
       color:var(--muted);
+      font-size:.95rem;
     }
 
-    /* RESPONSIVE */
+    /* MOBILE RESPONSIVE */
 
-    @media(max-width:768px){
-
-      nav{
-        padding:1rem;
-        flex-direction:column;
-        gap:1rem;
-      }
-
-      .nav-links{
-        flex-wrap:wrap;
-        justify-content:center;
-      }
-
-      .hero{
-        padding:0 1.5rem;
-        text-align:center;
-      }
-
-      .hero-buttons{
-        justify-content:center;
-      }
+    @media(max-width:992px){
 
       .about-grid,
       .contact-grid{
         grid-template-columns:1fr;
       }
 
+    }
+
+    @media(max-width:768px){
+
+      nav{
+        flex-direction:column;
+        gap:1rem;
+        padding:1rem;
+      }
+
+      .nav-links{
+        justify-content:center;
+        gap:1rem;
+      }
+
+      .hero{
+        text-align:center;
+        justify-content:center;
+        padding:9rem 1.5rem 4rem;
+      }
+
+      .hero p{
+        margin:auto;
+      }
+
+      .hero-buttons{
+        justify-content:center;
+      }
+
+      section{
+        padding:5rem 1.2rem;
+      }
+
+      .services-grid,
       .projects-grid{
         grid-template-columns:1fr;
+      }
+
+      .project-links{
+        flex-direction:column;
+      }
+
+      .project-btn{
+        width:100%;
+      }
+
+      .contact-cta{
+        padding:1.5rem;
+      }
+
+    }
+
+    @media(max-width:480px){
+
+      .logo{
+        font-size:1.7rem;
+      }
+
+      .hero h1{
+        font-size:3rem;
+      }
+
+      .hero p{
+        font-size:.95rem;
+      }
+
+      .btn{
+        width:100%;
+      }
+
+      .skill{
+        font-size:.75rem;
+      }
+
+      .stat h3{
+        font-size:2.5rem;
       }
 
     }
@@ -482,14 +554,16 @@
 
 <body>
 
-  <!-- NAV -->
+  <!-- NAVBAR -->
 
   <nav>
 
     <a href="#" class="logo">George.</a>
 
     <div class="nav-links">
+
       <a href="#about">About</a>
+      <a href="#services">Services</a>
       <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
 
@@ -498,6 +572,7 @@
          class="hire-btn">
          Hire Me
       </a>
+
     </div>
 
   </nav>
@@ -510,7 +585,7 @@
 
       <div class="badge">
         <span class="dot"></span>
-        Available for Work
+        Available for Freelance Work
       </div>
 
       <h1>
@@ -519,9 +594,11 @@
       </h1>
 
       <p>
-        A passionate beginner web developer building modern,
-        responsive websites with clean code, beautiful interfaces,
-        and creative user experiences.
+        A passionate frontend and fullstack web developer
+        building responsive websites, modern user interfaces,
+        backend systems with Node.js and PHP,
+        fixing website bugs, and updating websites
+        with clean professional designs.
       </p>
 
       <div class="hero-buttons">
@@ -560,30 +637,38 @@
         <div class="about-text">
 
           <p>
-            Hi! I'm George, a beginner web developer from Ghana
-            passionate about building real-world web applications
-            from the ground up.
+            Hi! I'm George, a frontend and fullstack
+            web developer from Ghana passionate about
+            building modern and responsive web applications.
           </p>
 
           <p>
-            I'm currently improving my skills in HTML, CSS,
-            JavaScript, Git, and responsive web design while
-            creating modern portfolio and web application projects.
+            I specialize in HTML, CSS, JavaScript,
+            Node.js, PHP, Git & GitHub,
+            frontend development, and backend systems.
           </p>
 
           <p>
-            Every project helps me grow stronger as a developer.
-            My goal is to deliver professional and visually engaging
-            products for clients worldwide.
+            I also help clients fix website bugs,
+            redesign outdated websites,
+            improve responsiveness,
+            and professionally update websites.
           </p>
 
           <div class="skills">
+
             <span class="skill">HTML5</span>
             <span class="skill">CSS3</span>
             <span class="skill">JavaScript</span>
-            <span class="skill">Responsive Design</span>
+            <span class="skill">Node.js</span>
+            <span class="skill">PHP</span>
             <span class="skill">Git & GitHub</span>
-            <span class="skill">UI / UX</span>
+            <span class="skill">Frontend Development</span>
+            <span class="skill">Backend Development</span>
+            <span class="skill">Responsive Design</span>
+            <span class="skill">Bug Fixing</span>
+            <span class="skill">Website Updates</span>
+
           </div>
 
         </div>
@@ -591,8 +676,8 @@
         <div class="stats">
 
           <div class="stat">
-            <h3>01+</h3>
-            <p>Years of Learning</p>
+            <h3>03+</h3>
+            <p>Projects Completed</p>
           </div>
 
           <div class="stat">
@@ -602,8 +687,68 @@
 
           <div class="stat">
             <h3>Open</h3>
-            <p>For Freelance Projects</p>
+            <p>Available for Freelance Projects</p>
           </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SERVICES -->
+
+  <section id="services">
+
+    <div class="container">
+
+      <p class="section-label">Services</p>
+
+      <h2 class="section-title">
+        What I can
+        <span>help with.</span>
+      </h2>
+
+      <div class="divider"></div>
+
+      <div class="services-grid">
+
+        <div class="service-card">
+
+          <h3>Frontend Development</h3>
+
+          <p>
+            I build modern and responsive user interfaces
+            using HTML, CSS, and JavaScript
+            with clean UI/UX designs.
+          </p>
+
+        </div>
+
+        <div class="service-card">
+
+          <h3>Backend Development</h3>
+
+          <p>
+            I develop backend systems using
+            Node.js and PHP including
+            authentication and dynamic functionality.
+          </p>
+
+        </div>
+
+        <div class="service-card">
+
+          <h3>Bug Fixing & Website Updates</h3>
+
+          <p>
+            I fix frontend bugs,
+            improve responsiveness,
+            redesign outdated websites,
+            and professionally update websites.
+          </p>
 
         </div>
 
@@ -635,21 +780,22 @@
         <div class="project-card">
 
           <span class="project-tag">
-            HTML / CSS / JavaScript
+            E-Commerce Website
           </span>
 
           <h3>GenixCool E-Commerce</h3>
 
           <p>
-            A modern responsive e-commerce website with futuristic UI,
-            responsive layouts, and interactive design built using
-            HTML, CSS, and JavaScript.
+            A futuristic responsive e-commerce website
+            with modern UI design and interactive layouts.
           </p>
 
           <div class="tech-stack">
+
             <span class="tech">HTML</span>
             <span class="tech">CSS</span>
             <span class="tech">JavaScript</span>
+
           </div>
 
           <div class="project-links">
@@ -670,26 +816,28 @@
 
         </div>
 
-        <!-- PROJECT 2 (UPDATED WITH YOUR TO-DO LINK) -->
+        <!-- PROJECT 2 -->
 
         <div class="project-card">
 
           <span class="project-tag">
-            JavaScript
+            JavaScript App
           </span>
 
           <h3>Interactive To-Do App</h3>
 
           <p>
-            A clean task management application built with vanilla
-            JavaScript featuring add, delete, and task completion
-            functionality.
+            A responsive task management application
+            featuring add, delete,
+            and task completion functionality.
           </p>
 
           <div class="tech-stack">
+
             <span class="tech">HTML</span>
             <span class="tech">CSS</span>
             <span class="tech">JavaScript</span>
+
           </div>
 
           <div class="project-links">
@@ -697,7 +845,43 @@
             <a href="https://georgeojediran21-droid.github.io/TO-DO-APP/"
                target="_blank"
                class="project-btn">
-              Live Website
+               Live Website
+            </a>
+
+          </div>
+
+        </div>
+
+        <!-- PROJECT 3 -->
+
+        <div class="project-card">
+
+          <span class="project-tag">
+            Authentication UI
+          </span>
+
+          <h3>Sign In & Sign Up Page</h3>
+
+          <p>
+            A responsive authentication interface
+            featuring login and registration pages
+            with modern UI design.
+          </p>
+
+          <div class="tech-stack">
+
+            <span class="tech">HTML</span>
+            <span class="tech">CSS</span>
+            <span class="tech">JavaScript</span>
+
+          </div>
+
+          <div class="project-links">
+
+            <a href="https://georgeojediran21-droid.github.io/sign-in-and-sign-up-page/"
+               target="_blank"
+               class="project-btn">
+               Live Website
             </a>
 
           </div>
@@ -730,8 +914,10 @@
         <div class="contact-info">
 
           <p>
-            Whether you have a project idea, business opportunity,
-            or just want to say hello — my inbox is always open.
+            Whether you need frontend development,
+            backend systems with Node.js or PHP,
+            bug fixing, or website updates,
+            feel free to contact me anytime.
           </p>
 
           <a href="mailto:georgeojediran21@gmail.com"
@@ -773,8 +959,9 @@
           <h3>Ready to start a project?</h3>
 
           <p>
-            Reach out directly through WhatsApp or email.
-            I respond quickly and professionally.
+            Reach out directly through WhatsApp
+            or email. I respond quickly
+            and professionally.
           </p>
 
           <a href="https://wa.me/2330504360181?text=Hi%20George%2C%20I%20found%20your%20portfolio%20website."
